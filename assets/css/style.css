@@ -1,0 +1,46 @@
+/* Configuración de Estilos Globales Hospitalarios */
+:root {
+    --azul-primario: #0d6efd;
+    --gris-fondo: #f8f9fa;
+    --texto-oscuro: #212529;
+}
+
+body {
+    background-color: var(--gris-fondo);
+    color: var(--texto-oscuro);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--azul-primario);
+    font-weight: 700;
+}
+
+/* Ajustes de componentes de interfaz */
+.navbar {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.card {
+    border: none !important;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03) !important;
+    border-radius: 12px !important;
+}
+
+/* Efectos visuales de transiciones */
+.fade-in-element {
+    animation: transitionUp 0.5s ease-out forwards;
+}
+
+@keyframes transitionUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

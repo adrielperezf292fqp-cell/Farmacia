@@ -1,0 +1,9 @@
+# Denegar la ejecución de scripts CGI y PHP en esta carpeta para evitar vulnerabilidades de seguridad (RCE)
+Options -ExecCGI
+RemoveHandler .php .phtml .php3 .php4 .php5 .php6 .php7 .php8 .phps
+ForceType application/octet-stream
+
+<FilesMatch "\.(php|phtml|php3|php4|php5|php6|php7|php8|phps|exe|pl|py|sh)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
